@@ -64,6 +64,7 @@ Authors
 * Renan Nazate
 * Gabriel
 * Leonardo
+* Omar Carrera
 
 Maintainers
 -----------
