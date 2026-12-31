@@ -134,6 +134,7 @@ Authors
 * Yazber Romero
 * Luis Romero
 * Jorge Quiguango
+* Omar Carrera
 
 Maintainers
 -----------
