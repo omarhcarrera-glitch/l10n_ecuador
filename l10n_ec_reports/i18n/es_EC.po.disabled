@@ -1,0 +1,213 @@
+# Translation of Odoo Server.
+# Ecuadorian Spanish translations.
+# Module: l10n_ec_reports
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: es_EC\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Libro de Socios"
+msgstr "Libro de Socios"
+
+msgid "Registro de Acciones / Cuotas"
+msgstr "Registro de Acciones / Cuotas"
+
+msgid "Registrar"
+msgstr "Registrar"
+
+msgid "Volver a Borrador"
+msgstr "Volver a Borrador"
+
+msgid "Observaciones"
+msgstr "Observaciones"
+
+msgid "Observaciones del registro societario..."
+msgstr "Observaciones del registro societario..."
+
+msgid "Libro de Actas"
+msgstr "Libro de Actas"
+
+msgid "Acta de Junta / Asamblea"
+msgstr "Acta de Junta / Asamblea"
+
+msgid "Aprobar"
+msgstr "Aprobar"
+
+msgid "Asistentes"
+msgstr "Asistentes"
+
+msgid "Un nombre por linea (socios / directores)..."
+msgstr "Un nombre por linea (socios / directores)..."
+
+msgid "Acuerdos"
+msgstr "Acuerdos"
+
+msgid "Puntos tratados y acuerdos adoptados..."
+msgstr "Puntos tratados y acuerdos adoptados..."
+
+msgid "Formularios SRI"
+msgstr "Formularios SRI"
+
+msgid "Ingresos fiscales"
+msgstr "Ingresos fiscales"
+
+msgid "Formulario 107 - Ingresos"
+msgstr "Formulario 107 - Ingresos"
+
+msgid "Gastos personales (107 / GP)"
+msgstr "Gastos personales (107 / GP)"
+
+msgid "Calcular e Imprimir"
+msgstr "Calcular e Imprimir"
+
+msgid "Cerrar"
+msgstr "Cerrar"
+
+msgid "The start date cannot be after the end date."
+msgstr "La fecha inicial no puede ser posterior a la fecha final."
+
+msgid "Libro"
+msgstr "Libro"
+
+msgid "The selected journals have no default liquidity \" \"account. Configure them first."
+msgstr "Los diarios seleccionados no tienen una cuenta de liquidez predeterminada. Configúrelos primero."
+
+msgid "Unknown book type: %s"
+msgstr "Tipo de libro desconocido: %s"
+
+msgid "No data for '%(title)s' in the selected period."
+msgstr "No hay datos para '%(title)s' en el período seleccionado."
+
+msgid "Cuentas de banco/caja"
+msgstr "Cuentas de bancos y caja"
+
+msgid "Filtro opcional: solo estas cuentas (Libro de Bancos / Caja)."
+msgstr "Filtro opcional: incluir únicamente estas cuentas (Libro de Bancos / Caja)."
+
+msgid "Unknown statement: %s"
+msgstr "Estado financiero desconocido: %s"
+
+msgid "Desde (apertura)"
+msgstr "Desde (apertura)"
+
+msgid "Hasta (cierre)"
+msgstr "Hasta (cierre)"
+
+msgid "Generate ATS"
+msgstr "Generar ATS"
+
+msgid "Validaciones REQ-ATS-001..."
+msgstr "Validaciones REQ-ATS-001..."
+
+msgid "Download ATS"
+msgstr "Descargar ATS"
+
+msgid "Validar (REQ-ATS-001)"
+msgstr "Validar (REQ-ATS-001)"
+
+msgid "Generate ATS XML"
+msgstr "Generar XML del ATS"
+
+msgid "Print Form 103"
+msgstr "Imprimir formulario 103"
+
+msgid "Print Form 104"
+msgstr "Imprimir formulario 104"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Estados Financieros SUPERCIAS"
+msgstr "Estados financieros de la SUPERCIAS"
+
+msgid "Imprimir"
+msgstr "Imprimir"
+
+msgid "Invalid year/month configuration"
+msgstr "Configuración de año o mes no válida"
+
+msgid "OK - no validation errors."
+msgstr "Correcto: no se encontraron errores de validación."
+
+msgid "Run a successful validation before generating the ATS XML."
+msgstr "Ejecute la validación correctamente antes de generar el XML del ATS."
+
+msgid "The generated ATS XML has an invalid root element."
+msgstr "El XML del ATS generado tiene un elemento raíz no válido."
+
+msgid "The ATS XSD schema file was not found."
+msgstr "No se encontró el archivo de esquema XSD del ATS."
+
+msgid "The generated ATS XML does not comply with ats_sri.xsd:\n%s"
+msgstr "El XML del ATS generado no cumple con ats_sri.xsd:\n%s"
+
+msgid "Could not validate ATS XML against ats_sri.xsd: %s"
+msgstr "No se pudo validar el XML del ATS con ats_sri.xsd: %s"
+
+msgid "Month"
+msgstr "Mes"
+
+msgid "Year"
+msgstr "Año"
+
+msgid "Company"
+msgstr "Compañía"
+
+msgid "Filename"
+msgstr "Nombre del archivo"
+
+msgid "Unknown form: %s"
+msgstr "Formulario desconocido: %s"
+
+msgid "Si es 0 se calcula automaticamente desde las ventas del "
+msgstr "Si es 0, se calcula automáticamente a partir de las ventas del "
+
+msgid "Libros Contables Ecuador"
+msgstr "Libros contables de Ecuador"
+
+msgid "Descargar XLSX"
+msgstr "Descargar XLSX"
+
+msgid "Descargar CSV"
+msgstr "Descargar CSV"
+
+msgid "Imprimir PDF"
+msgstr "Imprimir PDF"
+
+msgid "Exportar XLSX"
+msgstr "Exportar XLSX"
+
+msgid "Exportar CSV"
+msgstr "Exportar CSV"
+
+msgid "Acta No."
+msgstr "Acta n.º"
+
+msgid "One name per line (socios / directores)."
+msgstr "Un nombre por línea (socios / directores)."
+
+msgid "Minute body: points discussed and agreed resolutions."
+msgstr "Contenido del acta: puntos tratados y acuerdos adoptados."
+
+msgid "Numero"
+msgstr "Número"
+
+msgid "Socio / Accionista"
+msgstr "Socio / accionista"
+
+msgid "Numero de titulos"
+msgstr "Número de títulos"
+
+msgid "Valor nominal"
+msgstr "Valor nominal"
+
+msgid "Valor total"
+msgstr "Valor total"
+
+msgid "Moneda"
+msgstr "Moneda"

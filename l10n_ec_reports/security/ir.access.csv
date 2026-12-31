@@ -1,0 +1,9 @@
+id,name,model_id,group_id/id,operation,domain
+access_l10n_ec_ats_wizard,l10n.ec.ats.wizard,l10n_ec.ats.wizard,account.group_account_invoice,crud,
+access_l10n_ec_libro_wizard,l10n.ec.libro.wizard,l10n_ec.libro.wizard,account.group_account_invoice,crud,
+access_l10n_ec_form_wizard,l10n.ec.form.wizard,l10n_ec.form.wizard,account.group_account_invoice,crud,
+access_l10n_ec_financials_wizard,l10n.ec.financials.wizard,l10n_ec.financials.wizard,account.group_account_invoice,crud,
+access_l10n_ec_partner_share_user,l10n.ec.partner.share.user,l10n_ec.partner.share,account.group_account_user,crud,
+access_l10n_ec_partner_share_manager,l10n.ec.partner.share.manager,l10n_ec.partner.share,account.group_account_manager,crud,
+access_l10n_ec_assembly_minute_user,l10n.ec.assembly.minute.user,l10n_ec.assembly.minute,account.group_account_user,crud,
+access_l10n_ec_assembly_minute_manager,l10n.ec.assembly.minute.manager,l10n_ec.assembly.minute,account.group_account_manager,crud,

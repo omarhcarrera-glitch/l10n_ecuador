@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_l10n_ec_ats_wizard_form" model="ir.ui.view">
+            <field name="name">l10n_ec.ats.wizard.form</field>
+            <field name="model">l10n_ec.ats.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Generar ATS">
+                    <group>
+                        <group>
+                            <field name="date_month"/>
+                            <field name="date_year"/>
+                        </group>
+                        <group>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <field name="validation_passed" invisible="1"/>
+                    <group invisible="not validation_errors">
+                        <field name="validation_errors" nolabel="1"
+                               placeholder="Validaciones REQ-ATS-001..."/>
+                    </group>
+                    <group invisible="not xml_data">
+                        <field name="xml_filename" invisible="1"/>
+                        <field name="xml_data" filename="xml_filename" string="Descargar ATS"/>
+                    </group>
+                    <footer>
+                        <button string="Validar (REQ-ATS-001)" name="action_validate"
+                                type="object" class="btn-secondary"/>
+                        <button string="Generar XML del ATS" name="action_generate_ats"
+                                type="object" class="btn-primary"
+                                invisible="not validation_passed"/>
+                        <button string="Imprimir formulario 103" name="action_print_form103"
+                                type="object" class="btn-secondary"/>
+                        <button string="Imprimir formulario 104" name="action_print_form104"
+                                type="object" class="btn-secondary"/>
+                        <button string="Cerrar" class="btn-secondary" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_l10n_ec_ats_wizard" model="ir.actions.act_window">
+            <field name="name">Informe ATS</field>
+            <field name="res_model">l10n_ec.ats.wizard</field>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+        <record id="menu_l10n_ec_ats" model="ir.ui.menu">
+    <field name="name">Informe ATS</field>
+    <field name="parent_id" ref="account.menu_finance_reports"/>
+    <field name="action" ref="action_l10n_ec_ats_wizard"/>
+    <field name="sequence">30</field>
+</record>
+    </data>
+</odoo>

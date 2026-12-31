@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_model_l10n_ec_wizard_sale_withhold_group_user,model.l10n.ec.wizard.sale.withhold.group.user,l10n_ec.wizard.create.sale.withhold,base.group_user,cru,
+access_model_l10n_ec_wizard_sale_withhold_line_group_user,model.l10n.ec.wizard.sale.withhold.line.group.user,l10n_ec.wizard.create.sale.withhold.line,base.group_user,crud,
+access_model_l10n_ec_wizard_purchase_withhold_group_user,model.l10n.ec.wizard.purchase.withhold.group.user,l10n_ec.wizard.create.purchase.withhold,base.group_user,cru,
+access_model_l10n_ec_wizard_purchase_withhold_line_group_user,model.l10n.ec.wizard.purchase.withhold.line.group.user,l10n_ec.wizard.create.purchase.withhold.line,base.group_user,crud,

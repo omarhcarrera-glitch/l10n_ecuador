@@ -1,0 +1,10 @@
+id,name,model_id/id,group_id/id,operation,domain
+access_sri_key_type_read,Read SRI key type,model_sri_key_type,base.group_user,r,
+access_sri_key_type_admin_read,Admin read SRI key type,model_sri_key_type,base.group_system,r,
+access_sri_key_type_admin_write,Admin write SRI key type,model_sri_key_type,base.group_system,u,
+access_sri_key_type_admin_create,Admin create SRI key type,model_sri_key_type,base.group_system,c,
+access_sri_key_type_admin_unlink,Admin delete SRI key type,model_sri_key_type,base.group_system,d,
+access_ec_additional_read,Read additional information,model_l10n_ec_additional_information,base.group_user,r,
+access_ec_additional_write,Write additional information,model_l10n_ec_additional_information,base.group_user,u,
+access_ec_additional_create,Create additional information,model_l10n_ec_additional_information,base.group_user,c,
+access_ec_additional_unlink,Delete additional information,model_l10n_ec_additional_information,base.group_user,d,
